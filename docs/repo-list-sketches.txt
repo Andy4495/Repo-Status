@@ -7,7 +7,6 @@ sketch MSP430LowPowerTempSensor
 sketch MSP430TempSensorLCD
 sketch MSP430TempSensorWithDisplay
 sketch Outdoor-Weather-Sensor
-sketch PiMac
 sketch retro-calculator
 program skat-scoresheet
 sketch Sensor-Repeater

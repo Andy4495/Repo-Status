@@ -6,6 +6,7 @@ copy            Kentec_35_SPI
 copy            LCD_SharpBoosterPack_SPI
 archive         MSP-EXP430G2ET-Energia
 copy            OneMsTaskTimer
+archive         PiMac
 fork            SparkFun_Micro_OLED_Arduino_Library
 archive         Windows10-on-iMac2011
 fork            WIZ_Ethernet_Library
